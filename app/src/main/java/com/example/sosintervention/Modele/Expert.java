@@ -1,4 +1,4 @@
-package com.example.sosintervention;
+package com.example.sosintervention.Modele;
 
 import java.io.Serializable;
 
