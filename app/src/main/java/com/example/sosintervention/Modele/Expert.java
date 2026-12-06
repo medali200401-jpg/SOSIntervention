@@ -1,8 +1,6 @@
 package com.example.sosintervention.Modele;
 
-import java.io.Serializable;
-
-public class Expert implements Serializable {
+public class Expert  {
     //definir attributs
     private String nom;
     private String specialite;
@@ -40,6 +38,23 @@ public class Expert implements Serializable {
     public double getLongitude()      { return longitude; }
     public boolean isEstDisponible()  { return estDisponible; }
     public int getIconeResId()        { return iconeResId; }
+
+    //setters
+    public void setNom(String nom) { this.nom = nom; }
+    public void setSpecialite(String specialite) { this.specialite = specialite; }
+    public void setTarifHoraire(double tarifHoraire) { this.tarifHoraire = tarifHoraire; }
+    public void setTelephone(String telephone) { this.telephone = telephone; }
+    public void setEmail(String email) { this.email = email; }
+    public void setLatitude(double latitude) { this.latitude = latitude; }
+    public void setLongitude(double longitude) { this.longitude = longitude; }
+    public void setEstDisponible(boolean estDisponible) { this.estDisponible = estDisponible; }
+    public void setIconeResId(int iconeResId) { this.iconeResId = iconeResId; }
+
+    //affichage nom-specialte-tarifHoraire mt3 l'expert
+    @Override
+    public String toString() {
+        return nom + " - " + specialite + " - " + tarifHoraire + " DT/h";
+    }
 
 
 }
