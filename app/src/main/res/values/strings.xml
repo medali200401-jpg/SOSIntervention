@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">SOSIntervention</string>
+    <string name="icone_specialite">Icone de la spécialité</string>
 </resources>
