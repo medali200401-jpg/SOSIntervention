@@ -3,4 +3,21 @@
     <string name="titre_annuaire">Annuaire des Intervenants</string>
     <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
     <string name="icone_specialite">Icone de la spécialité</string>
+
+    <string name="appeler">📞 Appeler</string>
+    <string name="localiser">📍 Localiser</string>
+    <string name="demander_devis">✉️ Demander un devis</string>
+
+    <string name="format_rang">Intervenant n°%1$d sur %2$d</string>
+    <string name="format_tarif">Tarif horaire : %1$d DT/h</string>
+    <string name="format_tel">Téléphone : %1$s</string>
+    <string name="format_email">Email : %1$s</string>
+    <string name="format_gps">Position GPS : %1$.4f , %2$.4f</string>
+    <string name="disponible">Disponibilité : ✅ Disponible</string>
+    <string name="indisponible">Disponibilité : ❌ Indisponible</string>
+
+
+    <string name="erreur_pas_appel">Aucune application de téléphone disponible</string>
+    <string name="erreur_pas_carte">Aucune application de cartographie disponible</string>
+    <string name="erreur_pas_messagerie">Aucune application de messagerie disponible</string>
 </resources>

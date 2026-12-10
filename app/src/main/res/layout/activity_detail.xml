@@ -1,6 +1,117 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-             android:layout_width="match_parent"
-             android:layout_height="match_parent">
 
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <ImageView
+            android:id="@+id/detail_icone"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@string/icone_specialite"
+            tools:src="@drawable/ic_plombier"/>
+
+
+        <TextView
+            android:id="@+id/detail_rang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="italic"
+            android:textSize="14sp"
+            android:paddingTop="6dp"
+            tools:text="Intervenant n°1 sur 13"/>
+
+
+        <TextView
+            android:id="@+id/detail_nom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingTop="10dp"
+            tools:text="Ahmed Ben Salah"/>
+
+
+        <TextView
+            android:id="@+id/detail_specialite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:textSize="16sp"
+            android:paddingBottom="12dp"
+            tools:text="Plombier"/>
+
+
+        <TextView
+            android:id="@+id/detail_tarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            tools:text="Tarif horaire : 45 DT/h"/>
+
+
+        <TextView
+            android:id="@+id/detail_tel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            tools:text="Téléphone : 21600000001"/>
+
+
+        <TextView
+            android:id="@+id/detail_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            tools:text="Email : ahmed.plombier@mail.tn"/>
+
+
+        <TextView
+            android:id="@+id/detail_gps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            tools:text="Position GPS : 36.8065 , 10.1815"/>
+
+
+        <TextView
+            android:id="@+id/detail_dispo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="6dp"
+            tools:text="Disponibilité : Disponible"/>
+
+
+        <Button
+            android:id="@+id/btn_appeler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/appeler"
+            android:layout_marginTop="20dp"/>
+
+
+        <Button
+            android:id="@+id/btn_localiser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/localiser"/>
+
+        
+        <Button
+            android:id="@+id/btn_devis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/demander_devis"/>
+    </LinearLayout>
 </ScrollView>
